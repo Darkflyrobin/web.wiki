@@ -9,3 +9,6 @@ Welcome to the web wiki!
 
 # wechat
 https://www.cnblogs.com/txw1958/
+
+# redis
+https://blog.csdn.net/weixin_41822224/article/details/100154422
